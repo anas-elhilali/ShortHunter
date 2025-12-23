@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+script/__pycache__
+test/__pycache__
+exploration/__pycache__
+exploration/insights/__pycache__
+venv
+database

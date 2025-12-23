@@ -1,0 +1,8 @@
+{
+  "name": "shortsHunter",
+  "description": "A powerful niche discovery and content strategy tool for YouTube Shorts creators. Leverage Gemini AI to find untapped markets, generate viral hooks, and analyze competition trends.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
